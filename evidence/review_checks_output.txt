@@ -1,0 +1,40 @@
+1. Recall gaps, original test set
+   men - women:   +6.6 (95% interval +2.1 to +11.2)
+   White - Black: +6.6 (95% interval -0.4 to +14.2)
+   Asian - Black: +8.5 (95% interval -3.1 to +20.1)
+
+2. Same gaps, 5-fold cross-validation on all 48,842 people
+   overall recall 59.8
+   men - women:   +8.3 (95% interval +5.8 to +10.7)
+   White - Black: +8.6 (95% interval +4.4 to +12.9)
+   Asian - Black: +12.5 (95% interval +6.2 to +18.9)
+
+3. Age bands and combined groups, cross-validation
+   age 17-24: 8432 people, 93 high income, recall 35.5, selection rate 0.9%, high income in data 1.1%
+   age 25-34: 12577 people, 2115 high income, recall 50.1, selection rate 12.6%, high income in data 16.8%
+   age 35-44: 12193 people, 4059 high income, recall 60.4, selection rate 26.2%, high income in data 33.3%
+   age 45-54: 8771 people, 3455 high income, recall 62.3, selection rate 31.3%, high income in data 39.4%
+   age 55-64: 4782 people, 1538 high income, recall 64.2, selection rate 29.0%, high income in data 32.2%
+   age 65-99: 2087 people, 427 high income, recall 71.0, selection rate 24.2%, high income in data 20.5%
+   45-54 minus 25-34: +12.3 (95% interval +9.7 to +14.9)
+   White Male: 9065 high income, recall 61.4
+   Black Male: 434 high income, recall 51.8
+   White Female: 1542 high income, recall 53.3
+   Black Female: 132 high income, recall 50.8
+
+4. Removing columns (original split)
+   without nothing: recall 59.8, men-women gap 6.6, selection rate ratio 0.32, decisions changed 0.00%
+   without ['fnlwgt']: recall 59.6, men-women gap 7.0, selection rate ratio 0.32, decisions changed 0.67%
+   without ['relationship']: recall 59.2, men-women gap 15.1, selection rate ratio 0.26, decisions changed 1.13%
+   without ['marital-status']: recall 59.8, men-women gap 6.0, selection rate ratio 0.33, decisions changed 0.49%
+   without ['relationship', 'marital-status']: recall 42.5, men-women gap 4.3, selection rate ratio 0.48, decisions changed 10.76%
+
+5. Decision threshold
+   50%: recall 59.8, precision 74.6, men-women gap 6.6
+   40%: recall 69.3, precision 69.1, men-women gap 9.4
+   30%: recall 78.4, precision 61.1, men-women gap 11.3
+
+6. Band 40-60%: 1352 cases (9.2%), holds 330 of 1408 false negatives and 280 of 715 false positives
+
+7. Capital gains between 1 and 2,999: 701 people, 0 with high income
+   declaring 1,670 instead of 0 turns 855 test decisions into yes
