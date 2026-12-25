@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Allegato IV, punto 2(a)-(c) | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Allegato IV, punto 2(a)-(c) | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Spiegare com'è fatto il modello, quali scelte sono state prese e perché, così che un'altra persona possa ricostruirlo e ottenere gli stessi risultati.
 

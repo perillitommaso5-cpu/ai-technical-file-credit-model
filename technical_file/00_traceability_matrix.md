@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | AI Act, Arts. 9-15, 17, 19, 43, 47, 49, 72 | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | AI Act, Arts. 9-15, 17, 19, 43, 47, 49, 72 | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To link each AI Act requirement to the part of the file that addresses it, the evidence that supports it and its actual status. This is where a reviewer should start.
 

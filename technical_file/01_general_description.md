@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Annex IV, point 1 | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Annex IV, point 1 | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To state what the system is, what it is for, who uses it and who is affected. Risks, tests and limits all depend on this description.
 

@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Arts. 12 and 19 | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Arts. 12 and 19 | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To define what the system records, so that a decision can be reconstructed even months later. This is a specification: logging has not been built yet.
 

@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Artt. 72 e 73 · Allegato IV, punto 9 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Artt. 72 e 73 · Allegato IV, punto 9 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Stabilire cosa si misura dopo il rilascio, ogni quanto, con quale soglia e chi interviene. Il piano fa parte della documentazione tecnica (art. 72(3)).
 

@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Artt. 43, 47 e 48 · Allegati V e VI | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Artt. 43, 47 e 48 · Allegati V e VI | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Mostrare la dichiarazione che il fornitore dovrebbe firmare e spiegare perché oggi non può farlo.
 

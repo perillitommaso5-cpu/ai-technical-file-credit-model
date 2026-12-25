@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Annex IV, point 2(a)-(c) | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Annex IV, point 2(a)-(c) | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To explain how the model is built, which choices were made and why, so that another person can rebuild it and obtain the same results.
 

@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Allegato IV, punto 1 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Allegato IV, punto 1 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Dire cos'è il sistema, a cosa serve, chi lo usa e chi ne subisce gli effetti. Rischi, test e limiti dipendono tutti da questa descrizione.
 

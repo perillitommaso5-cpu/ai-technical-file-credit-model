@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 40 · Allegato IV, punti 6 e 7 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Art. 40 · Allegato IV, punti 6 e 7 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Tenere traccia di ciò che cambia e indicare gli standard seguiti, con il loro reale valore legale.
 
@@ -20,6 +20,7 @@
 | 0.1 | 25 dicembre 2026 | Prima stesura | Tommaso Perilli |
 | 0.9 | 25 dicembre 2026 | Verifica E-05, test SEC-01, chiusura di A-06, completamento di tutte le sezioni | Tommaso Perilli |
 | 0.9.1 | 25 dicembre 2026 | Review tecnica: controlli E-06, nuovo rischio R-14, azioni A-02, A-09 e A-11 corrette, soglie di monitoraggio riviste, dichiarazione sull'uso dell'AI | Tommaso Perilli |
+| 1.0 | 25 dicembre 2026 | Approvazione dell'autore | Tommaso Perilli |
 
 **Quando una modifica è sostanziale.** Se cambia lo scopo previsto, o se incide sulla conformità e non era stata prevista in origine, serve una nuova valutazione (art. 43(4)). Per questo sistema sarebbero sostanziali, per esempio, un nuovo tipo di modello o l'uso per fissare i tassi.
 

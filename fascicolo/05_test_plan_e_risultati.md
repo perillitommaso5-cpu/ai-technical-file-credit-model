@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Artt. 9(6)-(8) e 15 · Allegato IV, punto 2(g) | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Artt. 9(6)-(8) e 15 · Allegato IV, punto 2(g) | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Riassumere cosa è stato testato, con quali criteri e con quale esito. Dati e analisi completi sono nei report E-01 ed E-03.
 

@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Artt. 12 e 19 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Artt. 12 e 19 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Definire cosa registra il sistema, così che una decisione si possa ricostruire anche mesi dopo. È una specifica: il logging non è ancora realizzato.
 

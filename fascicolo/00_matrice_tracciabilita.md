@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | AI Act, artt. 9-15, 17, 19, 43, 47, 49, 72 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | AI Act, artt. 9-15, 17, 19, 43, 47, 49, 72 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Collegare ogni requisito dell'AI Act al punto del fascicolo che lo tratta, all'evidenza che lo dimostra e al suo stato reale. È il punto di partenza per chi esamina il fascicolo.
 

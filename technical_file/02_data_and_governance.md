@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Arts. 10 and 4a · Annex IV, point 2(d) | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Arts. 10 and 4a · Annex IV, point 2(d) | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To describe where the data come from, whom they represent, what limits they have and why those limits matter.
 

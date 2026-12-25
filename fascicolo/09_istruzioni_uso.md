@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 13 · Allegato IV, punto 1(h) | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Art. 13 · Allegato IV, punto 1(h) | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Dare alla banca le informazioni per usare il sistema correttamente. È scritto per chi lavora allo sportello o nell'ufficio crediti, non per chi sviluppa.
 

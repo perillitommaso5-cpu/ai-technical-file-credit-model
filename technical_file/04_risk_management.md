@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 9 · Annex IV, point 5 | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Art. 9 · Annex IV, point 5 | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To list the risks to people, rate them with a stated method, assign a measure to each one and say what risk remains.
 

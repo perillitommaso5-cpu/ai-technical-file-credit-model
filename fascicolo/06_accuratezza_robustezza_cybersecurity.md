@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 15 · Allegato IV, punti 2(h), 3 e 4 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Art. 15 · Allegato IV, punti 2(h), 3 e 4 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Dichiarare quanto il sistema è accurato, quanto regge ai disturbi e quanto è protetto, senza nascondere ciò che non è stato verificato.
 

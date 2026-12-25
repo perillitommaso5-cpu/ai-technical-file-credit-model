@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 15 · Annex IV, points 2(h), 3 and 4 | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Art. 15 · Annex IV, points 2(h), 3 and 4 | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To declare how accurate the system is, how well it withstands disturbances and how well it is protected, without hiding what has not been verified.
 

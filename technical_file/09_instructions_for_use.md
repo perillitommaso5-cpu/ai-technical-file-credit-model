@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 13 · Annex IV, point 1(h) | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Art. 13 · Annex IV, point 1(h) | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To give the bank the information it needs to use the system correctly. It is written for people who work at the counter or in the credit office, not for developers.
 

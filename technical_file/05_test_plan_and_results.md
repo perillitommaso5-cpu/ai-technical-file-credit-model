@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Arts. 9(6)-(8) and 15 · Annex IV, point 2(g) | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Arts. 9(6)-(8) and 15 · Annex IV, point 2(g) | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To summarise what was tested, against which criteria and with what outcome. Full data and analysis are in reports E-01 and E-03.
 

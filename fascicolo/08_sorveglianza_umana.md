@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 14 · Allegato IV, punti 2(e) e 3 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Art. 14 · Allegato IV, punti 2(e) e 3 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Descrivere come una persona capisce, controlla, corregge e ferma il sistema. Sono controlli progettati a partire dai difetti trovati nei test, non ancora realizzati.
 

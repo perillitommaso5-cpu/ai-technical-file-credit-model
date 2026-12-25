@@ -59,7 +59,7 @@ This is a study project with no legal value. The provider and the bank are ficti
 
 ### Use of AI
 
-Texts, translation and checks E-05 and E-06 were prepared with the support of an AI assistant. The author is responsible for the content.
+Texts, translation and checks E-05 and E-06 were prepared with the support of an AI assistant. The author has reviewed and approved them and is responsible for the content.
 
 ### Author
 
@@ -116,7 +116,7 @@ Il punto di partenza è la [matrice di tracciabilità](fascicolo/00_matrice_trac
 
 ### Uso dell'AI
 
-Testi, traduzione e verifiche E-05 ed E-06 sono stati preparati con il supporto di un assistente AI. La responsabilità dei contenuti è dell'autore.
+Testi, traduzione e verifiche E-05 ed E-06 sono stati preparati con il supporto di un assistente AI. L'autore li ha rivisti e approvati e ne è responsabile.
 
 ### Autore
 

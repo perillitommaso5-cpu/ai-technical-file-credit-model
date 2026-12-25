@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 9 · Allegato IV, punto 5 | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Art. 9 · Allegato IV, punto 5 | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Elencare i rischi per le persone, valutarli con un metodo dichiarato, assegnare una misura a ciascuno e dire quale rischio resta.
 

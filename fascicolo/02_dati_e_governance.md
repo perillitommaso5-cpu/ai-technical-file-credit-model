@@ -2,7 +2,7 @@
 
 | Fascicolo tecnico | Riferimento | Versione | Data | Stato |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 10 e 4a · Allegato IV, punto 2(d) | 0.9.1 | 25 dicembre 2026 | In revisione |
+| SRP-CREDITO 1.0.0 | Art. 10 e 4a · Allegato IV, punto 2(d) | 1.0 | 25 dicembre 2026 | Approvato |
 
 > **Scopo del documento.** Descrivere da dove vengono i dati, chi rappresentano, quali limiti hanno e perché quei limiti contano.
 

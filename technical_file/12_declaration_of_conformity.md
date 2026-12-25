@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Arts. 43, 47 and 48 · Annexes V and VI | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Arts. 43, 47 and 48 · Annexes V and VI | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To show the declaration the provider would have to sign and explain why it cannot be signed today.
 

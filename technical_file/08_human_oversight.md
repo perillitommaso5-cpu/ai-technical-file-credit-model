@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 14 · Annex IV, points 2(e) and 3 | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Art. 14 · Annex IV, points 2(e) and 3 | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To describe how a person understands, checks, corrects and stops the system. These controls were designed from the defects found in testing and have not been built yet.
 

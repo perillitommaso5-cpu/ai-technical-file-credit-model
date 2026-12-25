@@ -2,7 +2,7 @@
 
 | Technical file | Reference | Version | Date | Status |
 | --- | --- | --- | --- | --- |
-| SRP-CREDITO 1.0.0 | Art. 40 · Annex IV, points 6 and 7 | 0.9.1 | 25 December 2026 | Under review |
+| SRP-CREDITO 1.0.0 | Art. 40 · Annex IV, points 6 and 7 | 1.0 | 25 December 2026 | Approved |
 
 > **Purpose of this document.** To keep track of what changes and to list the standards followed, with their actual legal value.
 
@@ -20,6 +20,7 @@
 | 0.1 | 25 December 2026 | First draft | Tommaso Perilli |
 | 0.9 | 25 December 2026 | Check E-05, test SEC-01, closure of A-06, all sections completed | Tommaso Perilli |
 | 0.9.1 | 25 December 2026 | Technical review: checks E-06, new risk R-14, actions A-02, A-09 and A-11 corrected, monitoring thresholds revised, statement on the use of AI | Tommaso Perilli |
+| 1.0 | 25 December 2026 | Approval by the author | Tommaso Perilli |
 
 **When a change is substantial.** If the intended purpose changes, or if a change affects compliance and was not foreseen at the outset, a new assessment is needed (Art. 43(4)). For this system, examples of substantial changes would be a new type of model or its use to set interest rates.
 
