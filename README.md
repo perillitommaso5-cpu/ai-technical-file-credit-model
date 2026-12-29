@@ -63,7 +63,7 @@ Texts, translation and checks E-05 and E-06 were prepared with the support of an
 
 ### Author
 
-**Tommaso Perilli** – QA Engineer, working toward AI quality and AI Act compliance.
+**Tommaso Perilli** – Senior Software Quality Engineer, specialised in AI system testing and EU AI Act compliance.
 
 ---
 
@@ -120,4 +120,4 @@ Testi, traduzione e verifiche E-05 ed E-06 sono stati preparati con il supporto 
 
 ### Autore
 
-**Tommaso Perilli** – QA Engineer, in percorso verso la qualità dei sistemi AI e la conformità all'AI Act.
+**Tommaso Perilli** – Senior Software Quality Engineer, specializzato nel testing di sistemi AI e nella conformità all'AI Act.
